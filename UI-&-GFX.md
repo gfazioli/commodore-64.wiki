@@ -10,7 +10,7 @@ Press `CTRL + ?`
 
 # Quote Input
 
-![images/quote.png](./gfazioli/commodore-64/wiki/images/quote.png)
+![images/quote.png](gfazioli/commodore-64/wiki/images/quote.png)
 
 ```basic
 100 POKE 198,1:POKE 631,34
