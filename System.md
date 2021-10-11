@@ -78,6 +78,14 @@ Or
 POKE 828,0:SYS 828
 ```
 
+# RECOVER A LIST
+
+If you run a "NEW" command accidentally, you can recover the list by:
+
+```basic
+POKE 2050,1:SYS 42291:POKE 45, PEEK(34):POKE 46,PEEK(35):CLR
+```
+
 # MISCELLANEO SPECIAL EFFECT
 
 ```basic
