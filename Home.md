@@ -1,8 +1,4 @@
-Welcome to the Commodore-64 Tips & Tricks!
-
-## Tips & Tricks
-
-[Here](https://github.com/gfazioli/commodore-64/wiki) you'll find the complete list.
+# Welcome to the Commodore-64 Tips & Tricks!
 
 ## Emulator
 
