@@ -10,6 +10,8 @@ Press `CTRL + ?`
 
 # Quote Input
 
+![images/quote.png](images/quote.png)
+
 ```basic
 100 POKE 198,1:POKE 631,34
 110 INPUT A$
