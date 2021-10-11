@@ -2,7 +2,7 @@
 
 ```basic
 POKE 788,52
-``` 
+```
 
 # ENABLE RUN/STOP
 
@@ -22,7 +22,7 @@ POKE 809,255
 POKE 775,200
 ```
 
-# CHANGE COMMAND "LIST"
+# CHANGE COMMAND "LIST" IN "SHOW"
 
 First of all, we're going to copy the ROM to a writable RAM.
 
@@ -31,10 +31,52 @@ First of all, we're going to copy the ROM to a writable RAM.
 20 POKE N, PEEK(N):NEXT
 ```
 
+That's will take a while. Now you can free the RAM
 
+```basic
+POKE 1,54
+```
 
+Now, we're goinf to change command "LIST"
 
+```basic
+100 POKE 41229,83:POKE 41230,72:POKE 41231,79:POKE 41232,215
+```
 
+# RUN/STOP + RESTORE AND SPACE BAR EFFECT
+
+```basic
+POKE 648,4
+```
+
+Use the below to reset
+
+```basic
+POKE 648,4
+```
+
+# USEFUL SYS
+
+```basic
+SYS 65511 : REM CLOSE ALL FILES HANDLES
+SYS 65499 : REM SET THE CLOCK TO 0
+SYS 65514 : REM INCREMENT THE CLOCK
+SYS 64738 : REM RESTART THE SYSTEM
+SYS 64766 : REM RESTART
+SYS 58260 : REM RESTART
+```
+
+# KEY RESTORE
+
+```basic
+SYS 64759
+```
+
+Or
+
+```basic
+POKE 828,0:SYS 828
+```
 
 # MISCELLANEO SPECIAL EFFECT
 
@@ -45,4 +87,3 @@ PEEK 198 - KEYBOARD BUGGER VALUES
 PEEK 631-640 - KEYBOARD BUFFER FIFO MODE
 POKE 641-642 - LOW/HI OPERATION SYSTEM
 ```
-
